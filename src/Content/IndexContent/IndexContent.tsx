@@ -18,7 +18,7 @@ function IndexContent({ isMobile, siteMode }: {
       {siteMode === 'default' && (
         <div className={s.trailers}>
           {isMobile && <h4>Трейлеры</h4>}
-          <VkVideoEmbed videoId="24371598_456320201" />
+          <VkVideoEmbed videoId="1415705_456254363" />
         </div>
       )}
 
