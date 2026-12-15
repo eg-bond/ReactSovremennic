@@ -139,7 +139,7 @@ export const filmsArray = [
     title: 'Скрудж',
     beginDate: 'с 17 декабря',
     endDate: '',
-    pirate: false,
+    pirate: true,
     kind: 'Фэнтези, драма, комедия',
     director: 'Тай Уэст',
     duration: '116 мин. / 01:56',
