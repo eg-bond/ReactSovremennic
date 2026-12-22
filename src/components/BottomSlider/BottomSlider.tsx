@@ -10,7 +10,7 @@ import { removeLineBreaks } from '@/utils/formatTextWithLineBreaks';
 import type { CinemaStateT } from '@/types/cinema';
 import * as s from './BottomSlider.css';
 
-const LINKS = ['bogatyri', 'basta', 'elki_13', 'prostokvashino'];
+const LINKS = ['wizard_oz_2', 'umka', 'hottabych', 'cheburashka_3'];
 
 export const BottomSlider = memo<BottomSliderT>(function BottomSlider({ isMobile }) {
   const filmsToday = useMemo(
