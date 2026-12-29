@@ -19,13 +19,13 @@ const schedule = dataToObj(data);
 const finalSchedule = finalizeScedule(schedule);
 
 const datesArr: Array<[string, string, string]> = [
-  ['day4', 'Четверг', '24 декабря'],
-  ['day5', 'Пятница', '25 декабря'],
-  ['day6', 'Суббота', '26 декабря'],
-  ['day0', 'Воскресенье', '27 декабря'],
-  ['day1', 'Понедельник', '28 декабря'],
   ['day2', 'Вторник', '29 декабря'],
   ['day3', 'Среда', '30 декабря'],
+  ['day4', 'Четверг', '31 декабря'],
+  ['day5', 'Пятница', '1 января'],
+  ['day6', 'Суббота', '2 января'],
+  ['day0', 'Воскресенье', '3 января'],
+  ['day1', 'Понедельник', '4 января'],
 ];
 
 // Write final data to public/schedule.json file
