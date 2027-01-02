@@ -47,12 +47,12 @@ export const KaraokeAfishaSlide = () => (
     link={{
       type: SlideType.Modal,
       modalImage: {
-        src: '/Images/disco.jpg',
-        alt: 'Караоке афиша - ноябрь (крупным планом)',
+        src: '/Images/afisha_jan.jpg',
+        alt: 'Караоке афиша - январь (крупным планом)',
       },
     }}
-    alt="Караоке афиша - ноябрь"
-    imgSrc="/Images/disco.jpg"
+    alt="Караоке афиша - январь"
+    imgSrc="/Images/afisha_jan.jpg"
     tabIndex={2}
   />
 );
